@@ -1,7 +1,7 @@
 # -----------------------------------------------------------------
 # Customer Churn Analysis
 #
-# Jovan Trajceski
+
 # -----------------------------------------------------------------
 
 # Clear up data in global environment
@@ -45,9 +45,9 @@ library(knitr)
 
 
 
-setwd("C:/Users/Jovan Trajceski/Downloads/Churn")
+setwd("C:/Users/dell/Downloads")
 
-bankChurn <- read_csv('Churn_Modelling.csv')
+bankChurn <- read.table("Churn_Modelling.csv", header = TRUE)
 
 glimpse(bankChurn)
 
@@ -542,3 +542,4 @@ grid.arrange(c1, c2, ncol = 2)
 # This code comes without technical support of any kind. 
 # Under no circumstances will the author be held responsible for any use of this code in any way.
        
+
